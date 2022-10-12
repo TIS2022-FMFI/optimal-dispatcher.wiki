@@ -1,4 +1,3 @@
-# Dátum stretnutia : 10.10.2022 
 ### Účastníci zájazdu : Martin Ropjak, Rebeka Mikulášová , Ľubica Skláršová, Katarína Tibenská
 
 * prepisovanie schválených požiadaviek of GEFCO do formy katalógu požiadaviek
