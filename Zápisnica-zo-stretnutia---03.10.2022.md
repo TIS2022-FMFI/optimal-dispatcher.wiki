@@ -2,4 +2,8 @@
 * Spisovanie požiadaviek a poznámok z online hovoru so zadávateľom
 * Spisovanie dodatočných otázok pre zadávateľa
     * Preferencia UI
-    * Aká je možnosť v práci s DB 
+    * Možnosti v práci s DB 
+    * Jazyk aplikácie (anglicky alebo slovensky)
+    * Aké budú parametre vyhľadávania
+    * Po akej dobe zmazať prepravu
+
