@@ -4,3 +4,5 @@
 * Rozdelenie úloh
 * Prediskutovanie uživateľského rozhrania
 * Výber novej technológie pre aplikáciu 
+
+## Poznámky
