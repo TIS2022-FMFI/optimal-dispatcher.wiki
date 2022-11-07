@@ -7,6 +7,9 @@
 
 ## Poznámky
 * Prešli sme si ako nasetupovať virtual enviroment pre django project
-* Príkazy k vytváraniu budú v skupine, aj requirements file
-*
-*
+* Príkazy k vytváraniu budú v skupine, aj requirements.txt file
+* Zhodnotili sme vývoj frontendu a asi budeme používať react.js
+* Rozdelili sme oblasti na bližšie preštudovanie: 
+  * React - Rebeka
+  * Rest API - Katka, Ľubica
+  * Security - Martin
