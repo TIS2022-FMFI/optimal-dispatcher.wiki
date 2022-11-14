@@ -8,4 +8,5 @@ Prejsť si a skontrolovať:
 * návrh databázového modelu
 
 Poznámky zo stretnutia:
+
 Prešli sme si jednotlivo všetky vyššie spomenuté veci, skontrolovali sme ich a prediskutovali ich prípadné prerobenie
