@@ -1,6 +1,7 @@
 Účastníci zájazdu : Martin Ropjak, Rebeka Mikulášová , Ľubica Skláršová, Katarína Tibenská
 
 Agenda:
+
 Prejsť si a skontrolovať:
 * UML sequence diagram
 * návrh UI
