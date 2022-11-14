@@ -10,3 +10,9 @@ Prejsť si a skontrolovať:
 Poznámky zo stretnutia:
 
 Prešli sme si jednotlivo všetky vyššie spomenuté veci, skontrolovali sme ich a prediskutovali ich prípadné prerobenie
+
+Úlohy na ďalší týždeň:
+
+- Upraviť sequence diagram
+- Spraviť component diagram
+- Upraviť návrh UI
