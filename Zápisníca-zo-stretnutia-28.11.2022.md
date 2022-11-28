@@ -16,7 +16,7 @@
    * Fomulár na vytvorenie transportu - Katka
 
 ## Stretnutie so zadávateľom - 
-### Otátky: 1.12.2022 10:00
+### Otázky: 1.12.2022 10:00
 * Funkcionalita zasielanie mailu. Budeme ma5 mail, vytvorený nami alebo gefco z ktorého sa budú posielať maily užívateľom v 3 prípadoch.
    * Ak admin vytvorí účet pošle sa automaticky mail pre usera aby o tom vedel a mohol kontaktovať administrátora so žiadoťou o zaslanie hesla 
    * Ak user zabudne heslo môže si ho obnoviť na svoj email
