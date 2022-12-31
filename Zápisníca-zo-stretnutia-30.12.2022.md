@@ -10,3 +10,4 @@ Prešli sme si predbežné termíny dokončenia aplikácie:
 * 15.1 - hotová aplikácia
 * 25.1 - testovanie aplikácie, fixovanie nájdených chýb
 * 25.1-30.1 - nasadzovanie aplikácie
+* 1.2-5.1 - dokončenie dokumentácie
