@@ -8,6 +8,8 @@
 * Vyskusat mail 
 * Dokoncit posledne CSS upravy na stranke + responzivita forms 
 * Dokoncenie scriptu na mazanie starsich dat ako 2 tyzdne
+* Dokumentácia dorobit
+* Video natocit
 
 
 ## HTML korekcie
