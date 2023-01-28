@@ -8,3 +8,12 @@
 * Vyskusat mail 
 * Dokoncit posledne CSS upravy na stranke + responzivita forms 
 * Dokoncenie scriptu na mazanie starsich dat ako 2 tyzdne
+
+
+## HTML korekcie
+* Settings page/pass change - HTML valid
+* Transport list page - HTML valid
+* Locations list page, add page, update page, delete page - HTML valid
+
+
+## CSS korekcie
