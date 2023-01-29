@@ -15,7 +15,11 @@
 ## HTML korekcie
 * Settings page/pass change - HTML valid
 * Transport list page - HTML valid
+* Transport add, edit page - DUPLICITA ID
 * Locations list page, add page, update page, delete page - HTML valid
+* Groups list page, add page, update page, delete page, manage page - HTML valid
+* Branch list page, add page, update page, delete page, manage page - HTML valid
+* Users list page, add page, update page, delete page - HTML valid
 
 
 ## CSS korekcie
