@@ -23,3 +23,4 @@
 
 
 ## CSS korekcie
+* Všetky .css files sú CSS valid
